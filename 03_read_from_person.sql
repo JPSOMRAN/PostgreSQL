@@ -1,5 +1,4 @@
 -- 3. Verify inserted rows
-
 SELECT * FROM person;
 --calling * means 
 --calling all data/column
